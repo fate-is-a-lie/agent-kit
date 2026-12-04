@@ -23,6 +23,13 @@ Then end your turn — Orca wakes you with the worker's report. Do not poll.
 (In an Orca-managed terminal resolve the executable as the `orchestration`
 skill says; `orca-ide` is the right one on Linux outside Orca.)
 
+**Fallback on limits.** If the worker dies with a rate-limit, usage-limit or
+model-unavailable error (the run ends with an API refusal instead of a
+report), start a fresh worker on the same spec-file with
+`--model opencode-go/glm-5.3-flash` added to the `worker-start` command,
+and note the switch in your report to the user. Do not retry the
+rate-limited model again in the same task.
+
 The worker's job:
 
 1. Investigate the question against **primary sources** (official docs, source
