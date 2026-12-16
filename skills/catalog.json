@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "providers": {
+    "agent-kit": {
+      "owner": "Agent Kit contributors",
+      "visibility": "public",
+      "repository": "..",
+      "remote": "https://github.com/fate-is-a-lie/agent-kit.git",
+      "skill_paths": {
+        "ask-matt": ".agents/skills/ask-matt",
+        "chief-of-staff": ".agents/skills/chief-of-staff",
+        "claude-handoff": ".agents/skills/claude-handoff",
+        "code-review": ".agents/skills/code-review",
+        "codebase-design": ".agents/skills/codebase-design",
+        "diagnosing-bugs": ".agents/skills/diagnosing-bugs",
+        "domain-modeling": ".agents/skills/domain-modeling",
+        "git-guardrails-claude-code": ".agents/skills/git-guardrails-claude-code",
+        "grill-me": ".agents/skills/grill-me",
+        "grill-with-docs": ".agents/skills/grill-with-docs",
+        "grilling": ".agents/skills/grilling",
+        "handoff": ".agents/skills/handoff",
+        "implement": ".agents/skills/implement",
+        "implement-spec": ".agents/skills/implement-spec",
+        "improve-codebase-architecture": ".agents/skills/improve-codebase-architecture",
+        "loop-me": ".agents/skills/loop-me",
+        "migrate-to-shoehorn": ".agents/skills/migrate-to-shoehorn",
+        "pr": ".agents/skills/pr",
+        "prototype": ".agents/skills/prototype",
+        "research": ".agents/skills/research",
+        "retro": ".agents/skills/retro",
+        "scaffold-exercises": ".agents/skills/scaffold-exercises",
+        "setup-matt-pocock-skills": ".agents/skills/setup-matt-pocock-skills",
+        "setup-pre-commit": ".agents/skills/setup-pre-commit",
+        "setup-ts-deep-modules": ".agents/skills/setup-ts-deep-modules",
+        "software-factory": ".agents/skills/software-factory",
+        "tdd": ".agents/skills/tdd",
+        "teach": ".agents/skills/teach",
+        "to-questionnaire": ".agents/skills/to-questionnaire",
+        "to-spec": ".agents/skills/to-spec",
+        "to-tickets": ".agents/skills/to-tickets",
+        "triage": ".agents/skills/triage",
+        "wait-what": ".agents/skills/wait-what",
+        "wayfinder": ".agents/skills/wayfinder",
+        "wizard": ".agents/skills/wizard",
+        "writing-beats": ".agents/skills/writing-beats",
+        "writing-for-agents": ".agents/skills/writing-for-agents",
+        "writing-fragments": ".agents/skills/writing-fragments",
+        "writing-shape": ".agents/skills/writing-shape"
+      },
+      "catalog_path": "skills/catalog.json",
+      "notices": {
+        "NOTICE": {
+          "source_path": "NOTICE"
+        },
+        "LICENSE.mattpocock": {
+          "source_path": "provenance/upstream/mattpocock/LICENSE"
+        }
+      }
+    }
+  },
+  "skills": [
+    {
+      "provider": "agent-kit",
+      "skill": "ask-matt",
+      "group": "engineering",
+      "source": "ask-matt",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "chief-of-staff",
+      "group": "engineering",
+      "source": "chief-of-staff",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "claude-handoff",
+      "group": "engineering",
+      "source": "claude-handoff",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "code-review",
+      "group": "engineering",
+      "source": "code-review",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "codebase-design",
+      "group": "engineering",
+      "source": "codebase-design",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "diagnosing-bugs",
+      "group": "engineering",
+      "source": "diagnosing-bugs",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "domain-modeling",
+      "group": "engineering",
+      "source": "domain-modeling",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "git-guardrails-claude-code",
+      "group": "engineering",
+      "source": "git-guardrails-claude-code",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "grill-me",
+      "group": "engineering",
+      "source": "grill-me",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "grill-with-docs",
+      "group": "engineering",
+      "source": "grill-with-docs",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "grilling",
+      "group": "engineering",
+      "source": "grilling",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "handoff",
+      "group": "engineering",
+      "source": "handoff",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "implement",
+      "group": "engineering",
+      "source": "implement",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "implement-spec",
+      "group": "engineering",
+      "source": "implement-spec",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "improve-codebase-architecture",
+      "group": "engineering",
+      "source": "improve-codebase-architecture",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "loop-me",
+      "group": "engineering",
+      "source": "loop-me",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "migrate-to-shoehorn",
+      "group": "engineering",
+      "source": "migrate-to-shoehorn",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "pr",
+      "group": "engineering",
+      "source": "pr",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "prototype",
+      "group": "engineering",
+      "source": "prototype",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "research",
+      "group": "engineering",
+      "source": "research",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "retro",
+      "group": "engineering",
+      "source": "retro",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "scaffold-exercises",
+      "group": "engineering",
+      "source": "scaffold-exercises",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "setup-matt-pocock-skills",
+      "group": "engineering",
+      "source": "setup-matt-pocock-skills",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "setup-pre-commit",
+      "group": "engineering",
+      "source": "setup-pre-commit",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "setup-ts-deep-modules",
+      "group": "engineering",
+      "source": "setup-ts-deep-modules",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "software-factory",
+      "group": "engineering",
+      "source": "software-factory",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "tdd",
+      "group": "engineering",
+      "source": "tdd",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "teach",
+      "group": "engineering",
+      "source": "teach",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "to-questionnaire",
+      "group": "engineering",
+      "source": "to-questionnaire",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "to-spec",
+      "group": "engineering",
+      "source": "to-spec",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "to-tickets",
+      "group": "engineering",
+      "source": "to-tickets",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "triage",
+      "group": "engineering",
+      "source": "triage",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "wait-what",
+      "group": "engineering",
+      "source": "wait-what",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "wayfinder",
+      "group": "engineering",
+      "source": "wayfinder",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "wizard",
+      "group": "engineering",
+      "source": "wizard",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "writing-beats",
+      "group": "engineering",
+      "source": "writing-beats",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "writing-for-agents",
+      "group": "engineering",
+      "source": "writing-for-agents",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "writing-fragments",
+      "group": "engineering",
+      "source": "writing-fragments",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "writing-shape",
+      "group": "engineering",
+      "source": "writing-shape",
+      "internal": false
+    }
+  ]
+}
