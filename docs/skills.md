@@ -64,3 +64,9 @@ keeps backups, and refuses to replace locally edited managed copies without an e
 resolution. Project-authored skills outside the manifest remain project-owned. Updating
 the library does not update consumer projects; each project explicitly selects and installs
 a newer Agent Kit SHA after reviewing its preview.
+
+## Project setup
+
+`setup-project` adapts Matt Pocock’s `setup-matt-pocock-skills`; the source is pinned in `provenance/upstream/mattpocock/SOURCE` and the local rename is recorded in `provenance/skill-renames`. Its expanded setup and `tools/setup.py` are adapted from Kirill Sachkov’s Agent Kit (commit `32ec03b`).
+
+Preview a complete setup with `python3 tools/setup.py --project /path/to/project --ref FULL_40_CHARACTER_AGENT_KIT_SHA`; add `--apply` to install after review. The SHA must contain the starter template and selected skills. Run `$setup-project` in the target project afterwards to agree its policies. Existing locally modified skills are not overwritten.

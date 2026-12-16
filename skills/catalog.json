@@ -29,7 +29,7 @@
         "research": ".agents/skills/research",
         "retro": ".agents/skills/retro",
         "scaffold-exercises": ".agents/skills/scaffold-exercises",
-        "setup-matt-pocock-skills": ".agents/skills/setup-matt-pocock-skills",
+        "setup-project": ".agents/skills/setup-project",
         "setup-pre-commit": ".agents/skills/setup-pre-commit",
         "setup-ts-deep-modules": ".agents/skills/setup-ts-deep-modules",
         "software-factory": ".agents/skills/software-factory",
@@ -215,9 +215,9 @@
     },
     {
       "provider": "agent-kit",
-      "skill": "setup-matt-pocock-skills",
+      "skill": "setup-project",
       "group": "engineering",
-      "source": "setup-matt-pocock-skills",
+      "source": "setup-project",
       "internal": false
     },
     {

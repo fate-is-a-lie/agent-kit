@@ -41,12 +41,28 @@ def read_source(root: Path) -> dict[str, str]:
     return dict(line.split(": ", 1) for line in (root / UPSTREAM / "SOURCE").read_text().splitlines() if ": " in line)
 
 
+def external_names(root: Path) -> set[str]:
+    path = root / "provenance/skill-renames"
+    if not path.is_file():
+        return set()
+    return {line.split(":", 1)[0].strip() for line in path.read_text().splitlines()
+            if ":" in line and not line.lstrip().startswith("#")}
+
+
 def local_names(root: Path) -> dict[str, str]:
     path = root / UPSTREAM / "RENAMES"
     if not path.is_file():
         return {}
     lines = [line.split("#", 1)[0].strip() for line in path.read_text().splitlines()]
-    return dict(tuple(part.strip() for part in line.split(":", 1)) for line in lines if ":" in line)
+    result = dict(tuple(part.strip() for part in line.split(":", 1)) for line in lines if ":" in line)
+    overrides = root / "provenance/skill-renames"
+    if overrides.is_file():
+        for line in overrides.read_text().splitlines():
+            line = line.split("#", 1)[0].strip()
+            if ":" in line:
+                name, destination = line.split(":", 1)
+                result[name.strip()] = destination.strip()
+    return result
 
 
 def _atomic(path: Path, content: bytes) -> None:
@@ -360,7 +376,7 @@ def _merge_update(root: Path, checkout: Path, revision: str, date: str, reposito
                     shutil.copytree(source, selected / source.relative_to(checkout / "skills"))
             previous = read_source(root)
             write_snapshot(root, selected, revision, date, repository)
-            _atomic(root / UPSTREAM / "RENAMES", "".join(f"{name}: {local.get(name, name)}\n" for name in sorted(new) if local.get(name, name) != name).encode())
+            _atomic(root / UPSTREAM / "RENAMES", "".join(f"{name}: {local.get(name, name)}\n" for name in sorted(new) if local.get(name, name) != name and name not in external_names(root)).encode())
             notice = root / "NOTICE"
             if notice.is_file():
                 old_link = previous.get("repository", REPOSITORY) + "/tree/" + previous["revision"]
