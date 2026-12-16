@@ -1,5 +1,5 @@
 interface:
-  display_name: "Chief Of Staff"
-  short_description: "Delegate the work to fresh subagents and remember what it taught you in a dated wiki"
+  display_name: "EA"
+  short_description: "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context"
 policy:
   allow_implicit_invocation: false

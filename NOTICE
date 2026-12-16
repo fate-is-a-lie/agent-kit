@@ -1,0 +1,6 @@
+Some files in .agents/skills derive from Matt Pocock's skills repository and are adapted for this Agent Kit.
+
+Accepted upstream snapshot: https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3
+The upstream MIT license is retained at provenance/upstream/mattpocock/LICENSE.
+
+The local skills/ and project copies may contain adaptations. See provenance/upstream/mattpocock/SOURCE and docs/skills.md.

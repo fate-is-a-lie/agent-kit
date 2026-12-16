@@ -83,7 +83,7 @@ Do NOT close or modify any parent issue.
 
 <issue-template>
 
-## Parent
+## Parent (optional)
 
 A reference to the parent issue on the tracker (if the source was an existing issue, otherwise omit this section).
 
