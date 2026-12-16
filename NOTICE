@@ -4,3 +4,5 @@ Accepted upstream snapshot: https://github.com/mattpocock/skills/tree/0cf239c83c
 The upstream MIT license is retained at provenance/upstream/mattpocock/LICENSE.
 
 The local skills/ and project copies may contain adaptations. See provenance/upstream/mattpocock/SOURCE and docs/skills.md.
+
+The setup-project adaptation and tools/setup.py incorporate work from Kirill Sachkov’s Agent Kit, https://github.com/KirillSachkov/agent-kit (commit 32ec03b), under the MIT license in .agents/skills/setup-project/LICENSE.agent-kit.
