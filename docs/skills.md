@@ -33,11 +33,10 @@ The fingerprint binds the preview to the current library state and exact upstrea
 Applying updates the pristine snapshot and the adapted skill tree together. Commit and
 review that library change before distributing it.
 
-`research` is an adapted skill and remains in the merge flow. The provider rename
-`ea` currently maps to the local directory `chief-of-staff` in
-`provenance/upstream/mattpocock/RENAMES`; update its directory name only as a separate,
-reviewed API change. `setup-pre-commit` is retained as a local copy because upstream
-retired it; it is not part of the accepted upstream snapshot and will not be refreshed.
+`research` is an adapted skill and remains in the merge flow. `ea` keeps its upstream
+name and directory; there are currently no local upstream renames.
+`setup-pre-commit` is retained as a local copy because upstream retired it; it is not
+part of the accepted upstream snapshot and will not be refreshed.
 
 ## Install a pinned library version into a project
 

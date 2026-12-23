@@ -8,12 +8,12 @@
       "remote": "https://github.com/fate-is-a-lie/agent-kit.git",
       "skill_paths": {
         "ask-matt": ".agents/skills/ask-matt",
-        "chief-of-staff": ".agents/skills/chief-of-staff",
         "claude-handoff": ".agents/skills/claude-handoff",
         "code-review": ".agents/skills/code-review",
         "codebase-design": ".agents/skills/codebase-design",
         "diagnosing-bugs": ".agents/skills/diagnosing-bugs",
         "domain-modeling": ".agents/skills/domain-modeling",
+        "ea": ".agents/skills/ea",
         "git-guardrails-claude-code": ".agents/skills/git-guardrails-claude-code",
         "grill-me": ".agents/skills/grill-me",
         "grill-with-docs": ".agents/skills/grill-with-docs",
@@ -68,13 +68,6 @@
     },
     {
       "provider": "agent-kit",
-      "skill": "chief-of-staff",
-      "group": "engineering",
-      "source": "chief-of-staff",
-      "internal": false
-    },
-    {
-      "provider": "agent-kit",
       "skill": "claude-handoff",
       "group": "engineering",
       "source": "claude-handoff",
@@ -106,6 +99,13 @@
       "skill": "domain-modeling",
       "group": "engineering",
       "source": "domain-modeling",
+      "internal": false
+    },
+    {
+      "provider": "agent-kit",
+      "skill": "ea",
+      "group": "engineering",
+      "source": "ea",
       "internal": false
     },
     {

@@ -159,7 +159,7 @@ def check_pristine(root: Path) -> list[str]:
             names = local_names(root)
             upstream = borrowed(directory)
             # A rename may be recorded before its incoming upstream snapshot is accepted.
-            known_local = {local.get(name, name) for name in upstream}
+            known_local = {names.get(name, name) for name in upstream}
             for name, destination in names.items():
                 if destination not in known_local and not (root / LOCAL / destination / "SKILL.md").is_file():
                     errors.append(f"{UPSTREAM}/RENAMES: {name} maps to a missing local skill {destination}")
